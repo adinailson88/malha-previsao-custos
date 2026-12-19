@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -33,8 +34,17 @@ ARQUIVOS_OPCIONAIS = [
 ]
 
 
+def cabecalhos_hub(user_agent: str) -> dict:
+    """Cabecalhos de leitura do hub privado malha-ia (token opcional via HUB_MALHA_IA_TOKEN)."""
+    cab = {"User-Agent": user_agent}
+    token = os.environ.get("HUB_MALHA_IA_TOKEN", "").strip()
+    if token:
+        cab["Authorization"] = f"token {token}"
+    return cab
+
+
 def baixar_json(url: str, timeout: int) -> object:
-    req = Request(url, headers={"User-Agent": "malha-previsao-custos/1.0"})
+    req = Request(url, headers=cabecalhos_hub("malha-previsao-custos/1.0"))
     with urlopen(req, timeout=timeout) as resp:
         raw = resp.read().decode("utf-8")
     return json.loads(raw)
