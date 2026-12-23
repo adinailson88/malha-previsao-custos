@@ -13,35 +13,35 @@ ARIMA,sigma2,68436886579.2268,0,0,68436886579.2268,68436886579.2268,Sim
 ,,,,,,,
 SARIMAX-12,EQUAÃ‡ÃƒO,"SARIMAX(1,1,2)(1,1,1)[12] com exÃ³genas X = [PrecipitaÃ§Ã£o_mm, PerÃ­odo_Letivo]: combinaÃ§Ã£o de componentes AR/MA nÃ£o-sazonais e sazonais com diferenciaÃ§Ã£o ordinÃ¡ria (1) e sazonal (1), regredida sobre X.",,,,,
 SARIMAX-12,ConfiguraÃ§Ã£o,"SARIMAX(1,1,2)(1,1,1)[12]+exog",,,,,
-SARIMAX-12,AIC,2356.92,,,,,
-SARIMAX-12,BIC,2381.35,,,,,
+SARIMAX-12,AIC,2358.44,,,,,
+SARIMAX-12,BIC,2382.87,,,,,
 SARIMAX-12,"Usa exÃ³genas (chuva, letivo)",Sim,,,,,
-SARIMAX-12,x1,319.0012,973.3983,0.7431,-1588.8595,2226.8619,NÃ£o
-SARIMAX-12,x2,-13540.3766,196485.842,0.9451,-398652.6268,371571.8736,NÃ£o
-SARIMAX-12,const,0,17.2554,1,-33.8206,33.8206,NÃ£o
-SARIMAX-12,x3,0,1.7896,1,-3.5076,3.5076,NÃ£o
-SARIMAX-12,ar.L1,-0.6411,2.2501,0.7757,-5.0513,3.769,NÃ£o
-SARIMAX-12,ma.L1,-0.3795,2.3639,0.8725,-5.0128,4.2538,NÃ£o
-SARIMAX-12,ma.L2,-0.5443,2.3034,0.8132,-5.0589,3.9704,NÃ£o
-SARIMAX-12,ar.S.L12,0.3528,0.2654,0.1836,-0.1673,0.8729,NÃ£o
-SARIMAX-12,ma.S.L12,-0.9992,0.1626,0,-1.3178,-0.6806,Sim
-SARIMAX-12,sigma2,75783038352.1015,0.8097,0,75783038350.5145,75783038353.6885,Sim
+SARIMAX-12,x1,489.8057,1038.1466,0.6371,-1544.9617,2524.5731,NÃ£o
+SARIMAX-12,x2,-37210.4183,296302.6543,0.9001,-617963.6206,543542.784,NÃ£o
+SARIMAX-12,const,0,61.9487,1,-121.4195,121.4195,NÃ£o
+SARIMAX-12,x3,0,19.5121,1,-38.2436,38.2436,NÃ£o
+SARIMAX-12,ar.L1,-0.6858,1.9624,0.7267,-4.5321,3.1605,NÃ£o
+SARIMAX-12,ma.L1,-0.3083,2.0648,0.8813,-4.3554,3.7388,NÃ£o
+SARIMAX-12,ma.L2,-0.5757,1.9524,0.7681,-4.4025,3.2511,NÃ£o
+SARIMAX-12,ar.S.L12,0.3061,0.2727,0.2616,-0.2283,0.8405,NÃ£o
+SARIMAX-12,ma.S.L12,-0.9553,0.1823,0,-1.3127,-0.5979,Sim
+SARIMAX-12,sigma2,76218533953.728,0.4269,0,76218533952.8912,76218533954.5649,Sim
 ,,,,,,,
 SARIMAX-6,EQUAÃ‡ÃƒO,"SARIMAX(2,1,2)(0,1,1)[6] com exÃ³genas X = [PrecipitaÃ§Ã£o_mm, PerÃ­odo_Letivo]: combinaÃ§Ã£o de componentes AR/MA nÃ£o-sazonais e sazonais com diferenciaÃ§Ã£o ordinÃ¡ria (1) e sazonal (1), regredida sobre X.",,,,,
 SARIMAX-6,ConfiguraÃ§Ã£o,"SARIMAX(2,1,2)(0,1,1)[6]+exog",,,,,
-SARIMAX-6,AIC,2685.58,,,,,
-SARIMAX-6,BIC,2711.33,,,,,
+SARIMAX-6,AIC,2685.49,,,,,
+SARIMAX-6,BIC,2711.23,,,,,
 SARIMAX-6,"Usa exÃ³genas (chuva, letivo)",Sim,,,,,
-SARIMAX-6,x1,134.9643,928.2208,0.8844,-1684.3484,1954.277,NÃ£o
-SARIMAX-6,x2,21539.6547,212536.452,0.9193,-395031.7912,438111.1007,NÃ£o
-SARIMAX-6,const,0,7.5092,1,-14.7179,14.7179,NÃ£o
-SARIMAX-6,x3,0,â€”,â€”,â€”,â€”,
-SARIMAX-6,ar.L1,-1.089,0.3184,0.0006,-1.7131,-0.4649,Sim
-SARIMAX-6,ar.L2,-0.0979,0.3011,0.7452,-0.6881,0.4924,NÃ£o
-SARIMAX-6,ma.L1,0.0697,0.1413,0.6219,-0.2072,0.3466,NÃ£o
-SARIMAX-6,ma.L2,-0.9453,0.1147,0,-1.1702,-0.7205,Sim
-SARIMAX-6,ma.S.L6,-0.9149,0.0902,0,-1.0916,-0.7381,Sim
-SARIMAX-6,sigma2,80952748853.6931,0.7127,0,80952748852.2963,80952748855.09,Sim
+SARIMAX-6,x1,31.0382,506.833,0.9512,-962.3546,1024.4309,NÃ£o
+SARIMAX-6,x2,46112.03,244922.1107,0.8507,-433935.307,526159.3671,NÃ£o
+SARIMAX-6,const,0,â€”,â€”,â€”,â€”,
+SARIMAX-6,x3,0,5.654,1,-11.0818,11.0818,NÃ£o
+SARIMAX-6,ar.L1,-1.0962,0.3406,0.0013,-1.7638,-0.4287,Sim
+SARIMAX-6,ar.L2,-0.1019,0.3122,0.7443,-0.7138,0.5101,NÃ£o
+SARIMAX-6,ma.L1,0.0665,0.1826,0.7156,-0.2913,0.4243,NÃ£o
+SARIMAX-6,ma.L2,-0.9392,0.1653,0,-1.2632,-0.6152,Sim
+SARIMAX-6,ma.S.L6,-0.934,0.0985,0,-1.1271,-0.7409,Sim
+SARIMAX-6,sigma2,81624914449.2937,0.2949,0,81624914448.7156,81624914449.8717,Sim
 ,,,,,,,
 Holt-Winters,EQUAÃ‡ÃƒO,Holt-Winters Aditivo: â„“(t) = Î±Â·y(t) + (1-Î±)Â·[â„“(t-1) + b(t-1)]; b(t) = Î²Â·[â„“(t)-â„“(t-1)] + (1-Î²)Â·b(t-1); s(t) = Î³Â·[y(t)-â„“(t)] + (1-Î³)Â·s(t-12). Forecast: Å·(t+h) = â„“(t) + hÂ·b(t) + s(t-12+h).,,,,,
 Holt-Winters,ConfiguraÃ§Ã£o,"HW(Î±=0.040,Î²=0.040,Î³=0.137)",,,,,
@@ -55,18 +55,18 @@ Holt-Winters,perÃ­odo sazonal,12,â€”,â€”,â€”,â€”,
 ,,,,,,,
 Prophet/UC,EQUAÃ‡ÃƒO,"UnobservedComponents (Harvey, 1989) â€” fallback ativado por indisponibilidade do Prophet/cmdstanpy. y(t) = Î¼(t) + Î³(t) + Î²Â·X(t) + Îµ(t), onde Î¼(t) Ã© tendÃªncia local linear (level + slope), Î³(t) Ã© sazonalidade trigonomÃ©trica de perÃ­odo 12, Î²Â·X(t) sÃ£o regressores exÃ³genos (precipitaÃ§Ã£o, letivo) e Îµ(t) ~ N(0,ÏƒÂ²). EstimaÃ§Ã£o por filtro de Kalman e mÃ¡xima verossimilhanÃ§a.",,,,,
 Prophet/UC,ConfiguraÃ§Ã£o,UnobservedComponents(LLT + seasonal=12 + exog),,,,,
-Prophet/UC,AIC,2933.53,,,,,
-Prophet/UC,BIC,2954.37,,,,,
+Prophet/UC,AIC,2934.5,,,,,
+Prophet/UC,BIC,2955.34,,,,,
 Prophet/UC,"Usa exÃ³genas (chuva, letivo)",Sim,,,,,
 Prophet/UC,modelo,NaN,â€”,â€”,â€”,â€”,
-Prophet/UC,AIC,2933.5328,â€”,â€”,â€”,â€”,
-Prophet/UC,BIC,2954.3742,â€”,â€”,â€”,â€”,
-Prophet/UC,sigma2.irregular,92884295796.0606,22062105608.209,0,49642568803.9708,136126022788.1503,Sim
-Prophet/UC,sigma2.level,87777959.0598,12671983265.0508,0.9945,-24749309240.4397,24924865158.5593,NÃ£o
-Prophet/UC,sigma2.trend,4337020969.0873,7228681691.2469,0.5485,-9831195145.7566,18505237083.9313,NÃ£o
-Prophet/UC,sigma2.seasonal,92884295796.0606,27983008794.4199,0.0009,38037598558.9977,147730993033.1235,Sim
-Prophet/UC,beta.x1,-539.0634,1910.5979,0.7778,-4283.8354,3205.7086,NÃ£o
-Prophet/UC,beta.x2,12645.3848,3133373.6241,0.9968,-6128766.9184,6154057.688,NÃ£o
+Prophet/UC,AIC,2934.5032,â€”,â€”,â€”,â€”,
+Prophet/UC,BIC,2955.3446,â€”,â€”,â€”,â€”,
+Prophet/UC,sigma2.irregular,94660134778.9962,31904715236.3603,0.003,32126892915.7301,157193376642.2623,Sim
+Prophet/UC,sigma2.level,87777959.0598,60227535888.9941,0.9988,-117958192383.3687,118133748301.4883,NÃ£o
+Prophet/UC,sigma2.trend,4337020969.0873,7729602670.2785,0.5747,-10813000264.6585,19487042202.8332,NÃ£o
+Prophet/UC,sigma2.seasonal,94660134778.9962,52028711888.1049,0.0689,-7316140521.6894,196636410079.6818,NÃ£o
+Prophet/UC,beta.x1,157.5837,3108.2604,0.9596,-5934.6068,6249.7741,NÃ£o
+Prophet/UC,beta.x2,-14162.3051,3275310.9066,0.9965,-6433771.682,6405447.0719,NÃ£o
 Prophet/UC,beta.const,0,0,â€”,0,0,
 Prophet/UC,beta.x3,0,0,â€”,0,0,
 ,,,,,,,
@@ -80,16 +80,16 @@ Theta,perÃ­odo sazonal,12,â€”,â€”,â€”,â€”,
 GradientBoosting,EQUAÃ‡ÃƒO,"Gradient Boosting com forecast DIRETO multi-step (Bontempi, Taieb & Le Borgne, 2013): para cada horizonte h âˆˆ {1,...,12}, treina-se modelo independente Å·(t+h) = F_h(x_t), onde F_h = Î£â±¼ Î³â±¼Â·hâ±¼(x). Total: 12 modelos especializados. Features: lag_1..lag_12, mÃ©dias mÃ³veis, mÃªs, precipitaÃ§Ã£o, letivo, Ã¡rea construÃ­da mÂ², Ã¡rea total mÂ² [v3.8].",,,,,
 GradientBoosting,ConfiguraÃ§Ã£o,"GBR-DIRECT(H=12, n=200, depth=3, lr=0.05)",,,,,
 GradientBoosting,"Usa exÃ³genas (chuva, letivo)",Sim,,,,,
-GradientBoosting,importÃ¢ncia_lag_1,0.1191,â€”,â€”,â€”,â€”,
-GradientBoosting,importÃ¢ncia_lag_2,0.1237,â€”,â€”,â€”,â€”,
-GradientBoosting,importÃ¢ncia_lag_3,0.1145,â€”,â€”,â€”,â€”,
-GradientBoosting,importÃ¢ncia_lag_6,0.1912,â€”,â€”,â€”,â€”,
-GradientBoosting,importÃ¢ncia_lag_12,0.1507,â€”,â€”,â€”,â€”,
-GradientBoosting,importÃ¢ncia_mm_3,0.0537,â€”,â€”,â€”,â€”,
-GradientBoosting,importÃ¢ncia_mm_6,0.1325,â€”,â€”,â€”,â€”,
-GradientBoosting,importÃ¢ncia_mes,0.0596,â€”,â€”,â€”,â€”,
-GradientBoosting,importÃ¢ncia_precipitacao,0.0507,â€”,â€”,â€”,â€”,
-GradientBoosting,importÃ¢ncia_letivo,0.0043,â€”,â€”,â€”,â€”,
+GradientBoosting,importÃ¢ncia_lag_1,0.1218,â€”,â€”,â€”,â€”,
+GradientBoosting,importÃ¢ncia_lag_2,0.1212,â€”,â€”,â€”,â€”,
+GradientBoosting,importÃ¢ncia_lag_3,0.1164,â€”,â€”,â€”,â€”,
+GradientBoosting,importÃ¢ncia_lag_6,0.19,â€”,â€”,â€”,â€”,
+GradientBoosting,importÃ¢ncia_lag_12,0.1607,â€”,â€”,â€”,â€”,
+GradientBoosting,importÃ¢ncia_mm_3,0.0624,â€”,â€”,â€”,â€”,
+GradientBoosting,importÃ¢ncia_mm_6,0.1341,â€”,â€”,â€”,â€”,
+GradientBoosting,importÃ¢ncia_mes,0.0675,â€”,â€”,â€”,â€”,
+GradientBoosting,importÃ¢ncia_precipitacao,0.0218,â€”,â€”,â€”,â€”,
+GradientBoosting,importÃ¢ncia_letivo,0.0042,â€”,â€”,â€”,â€”,
 GradientBoosting,importÃ¢ncia_area_construida,0,â€”,â€”,â€”,â€”,
 GradientBoosting,importÃ¢ncia_area_total,0,â€”,â€”,â€”,â€”,
 ,,,,,,,
@@ -98,14 +98,14 @@ LSTM_Forecast,ConfiguraÃ§Ã£o,"LSTM(W=12,units=64)+exog4",,,,,
 LSTM_Forecast,"Usa exÃ³genas (chuva, letivo)",Sim,,,,,
 LSTM_Forecast,arquitetura,NaN,â€”,â€”,â€”,â€”,
 ,,,,,,,
-Ensemble,EQUAÃ‡ÃƒO,"Ensemble = 0.190Â·ARIMA + 0.140Â·SARIMAX-12 + 0.147Â·SARIMAX-6 + 0.102Â·Holt-Winters + 0.066Â·Prophet/UC + 0.100Â·Theta + 0.062Â·GradientBoosting + 0.193Â·LSTM_Forecast. Pesos âˆ 1/RMSE_holdout, normalizados.",,,,,
+Ensemble,EQUAÃ‡ÃƒO,"Ensemble = 0.194Â·ARIMA + 0.161Â·SARIMAX-12 + 0.151Â·SARIMAX-6 + 0.104Â·Holt-Winters + 0.069Â·Prophet/UC + 0.101Â·Theta + 0.064Â·GradientBoosting + 0.156Â·LSTM_Forecast. Pesos âˆ 1/RMSE_holdout, normalizados.",,,,,
 Ensemble,ConfiguraÃ§Ã£o,MÃ©dia ponderada por 1/RMSE,,,,,
 Ensemble,"Usa exÃ³genas (chuva, letivo)",Sim,,,,,
-Ensemble,peso_ARIMA,0.1903,â€”,â€”,â€”,â€”,
-Ensemble,peso_SARIMAX-12,0.14,â€”,â€”,â€”,â€”,
-Ensemble,peso_SARIMAX-6,0.1474,â€”,â€”,â€”,â€”,
-Ensemble,peso_Holt-Winters,0.1022,â€”,â€”,â€”,â€”,
-Ensemble,peso_Prophet/UC,0.0658,â€”,â€”,â€”,â€”,
-Ensemble,peso_Theta,0.0995,â€”,â€”,â€”,â€”,
-Ensemble,peso_GradientBoosting,0.0622,â€”,â€”,â€”,â€”,
-Ensemble,peso_LSTM_Forecast,0.1926,â€”,â€”,â€”,â€”,
+Ensemble,peso_ARIMA,0.1937,â€”,â€”,â€”,â€”,
+Ensemble,peso_SARIMAX-12,0.1608,â€”,â€”,â€”,â€”,
+Ensemble,peso_SARIMAX-6,0.151,â€”,â€”,â€”,â€”,
+Ensemble,peso_Holt-Winters,0.104,â€”,â€”,â€”,â€”,
+Ensemble,peso_Prophet/UC,0.0685,â€”,â€”,â€”,â€”,
+Ensemble,peso_Theta,0.1013,â€”,â€”,â€”,â€”,
+Ensemble,peso_GradientBoosting,0.0642,â€”,â€”,â€”,â€”,
+Ensemble,peso_LSTM_Forecast,0.1565,â€”,â€”,â€”,â€”,
